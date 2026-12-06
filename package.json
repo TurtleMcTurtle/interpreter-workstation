@@ -327,7 +327,7 @@
     "use-stick-to-bottom": "1.1.1",
     "use-sync-external-store": "1.6.0",
     "whatsapp-rust-bridge": "0.6.0-alpha.42",
-    "ws": "8.21.1",
+    "ws": "8.23.0",
     "xml-formatter": "3.6.7",
     "zod": "4.1.12"
   },
@@ -354,7 +354,7 @@
       "shell-quote": "1.10.0",
       "tmp@<0.2.7": "0.2.7",
       "undici": "7.29.0",
-      "ws": "8.21.1",
+      "ws": "8.23.0",
       "underscore@<1.13.8": "1.13.8"
     },
     "onlyBuiltDependencies": [
